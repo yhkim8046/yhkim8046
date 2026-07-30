@@ -1,5 +1,3 @@
-![header](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,100:2563eb\&height=220\&section=header\&text=Yuhwan%20Kim\&fontSize=55\&fontColor=ffffff\&desc=Cloud%20%26%20GPU%20Platform%20Engineer\&descSize=20\&descAlignY=70)
-
 # 👋 Hi, I'm Yuhwan
 
 **Cloud & GPU Platform Engineer** focused on **Kubernetes, AI Infrastructure, and LLMOps**.
@@ -223,8 +221,6 @@ SRE
 
 ## 📫 Contact
 
-* GitHub: [@yhkim8046](https://github.com/yhkim8046)
-
+* email: yhkim8046@gmail.com
 ---
 
-> Building reliable infrastructure for AI workloads.
