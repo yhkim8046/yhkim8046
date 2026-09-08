@@ -162,7 +162,7 @@ Developed in collaboration with **The Culture and Design Lab**.
 
 * ☸️ **Certified Kubernetes Administrator (CKA)**
 * ☁️ **AWS Certified Solutions Architect – Associate**
-* 📊 **ADsP — Advanced Data Analytics Semi-Professional**
+
 
 ---
 
