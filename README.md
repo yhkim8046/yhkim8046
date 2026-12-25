@@ -8,6 +8,17 @@ My background spans software development, cloud-native infrastructure, and produ
 
 ---
 
+## 💼 Professional Experience
+
+**Cloud & AI Infrastructure Engineer at Clush** (Aug 2025 – Present)
+
+- Co-operate GPU Kubernetes infrastructure and support training and inference workloads.
+- Troubleshoot platform and networking issues and improve observability and reliability.
+- Build and optimize RAG and air-gapped AI model-serving solutions.
+- Provide technical advisory, customer support, and training for AI platform users.
+
+---
+
 ## 🚀 What I'm Working On
 
 * Operating production **Kubernetes & GPU infrastructure**
@@ -31,7 +42,7 @@ My background spans software development, cloud-native infrastructure, and produ
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible\&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm\&logoColor=white)
 
-**Kubernetes · Kubespray · Helm · Argo CD · Jenkins · Istio · Cilium · Kyverno · Terraform · Ansible**
+**Kubernetes · Kubespray · Helm · Argo CD · Jenkins · Istio · Cilium · Kyverno · Terraform · Ansible · AWS (EC2, S3, ECS, Fargate, EKS, Lambda, SQS, Aurora) · Naver Cloud**
 
 ---
 
@@ -40,7 +51,7 @@ My background spans software development, cloud-native infrastructure, and produ
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?logo=nvidia\&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python\&logoColor=white)
 
-**NVIDIA GPU · CUDA · GPU Operator · DCGM · vLLM · KServe · Qdrant · RAG · LLM Serving**
+**NVIDIA GPU · CUDA · GPU Operator · DCGM · vLLM · KServe · Qdrant · RAG · LLM Serving · Amazon Bedrock · Amazon SageMaker · Run:ai**
 
 ---
 
@@ -49,7 +60,7 @@ My background spans software development, cloud-native infrastructure, and produ
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus\&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana\&logoColor=white)
 
-**Prometheus · Grafana · DCGM Exporter · Datadog · Loki**
+**Prometheus · Grafana · DCGM Exporter · Datadog · Loki · Thanos**
 
 ---
 
@@ -60,7 +71,7 @@ My background spans software development, cloud-native infrastructure, and produ
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git\&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux\&logoColor=black)
 
-**Go · Python · Linux · Git · REST API**
+**Go · Python · Linux · Git · REST API · Shell Scripting · RDBMS**
 
 ---
 
@@ -161,25 +172,9 @@ Developed in collaboration with **The Culture and Design Lab**.
 ## 📜 Certifications
 
 * ☸️ **Certified Kubernetes Administrator (CKA)**
+* 🔐 **Certified Kubernetes Security Specialist (CKS)**
 * ☁️ **AWS Certified Solutions Architect – Associate**
 
-
----
-
-## 🏆 Experience & Activities
-
-### Kakao × Goorm — Goormthon Deep Dive
-
-**Cloud Native Engineering**
-
-Studied and built cloud-native systems with a focus on Kubernetes, infrastructure, backend development, and DevOps.
-
-### Goormthon Deep Dive Hackathon
-
-🏆 **Excellence Award — 3rd Place**
-
-* Team Leader
-* Backend Developer
 
 ---
 
@@ -191,17 +186,6 @@ Studied and built cloud-native systems with a focus on Kubernetes, infrastructur
 
 * Major: **Software Development**
 * Minor: **Business Management**
-
----
-
-## 🌱 Currently Learning
-
-* Kubernetes Security / **CKS**
-* LLMOps / MLOps
-* GPU & CUDA fundamentals
-* Distributed model serving
-* LLM inference optimization
-* AI Platform Engineering
 
 ---
 
