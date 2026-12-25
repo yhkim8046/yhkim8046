@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yuhwan
 
-**Cloud & GPU Platform Engineer** focused on **Kubernetes, AI Infrastructure, and LLMOps**.
+**MLOps Engineer** focused on **Kubernetes, AI Infrastructure, and LLMOps**.
 
 I work on production Kubernetes and GPU infrastructure and am expanding my experience into LLM serving, inference optimization, observability, and AI platform engineering.
 
